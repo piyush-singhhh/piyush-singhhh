@@ -90,7 +90,7 @@ I enjoy solving challenging problems, building backend applications, and explori
 ## 🔥 Coding Profiles
 
 <p>
-  <a href="[https://leetcode.com/](https://leetcode.com/u/piyush___singh/)">
+  <a href="https://leetcode.com/u/piyush___singh/">
     <img src="https://img.shields.io/badge/LeetCode-1000%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
   </a>
 </p>
